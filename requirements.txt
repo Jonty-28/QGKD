@@ -1,0 +1,8 @@
+numpy>=1.26,<2
+pandas>=1.5,<3
+rdkit>=2023.9
+scikit-learn>=1.5,<2
+torch>=2.1
+tqdm>=4.66
+transformers>=4.40,<5
+unimol-tools==0.1.4.post1
