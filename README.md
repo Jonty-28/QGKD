@@ -9,8 +9,6 @@ lowest-energy valid structure. Its optimization success rate and energy per
 heavy atom are combined into a quality score, which controls how strongly the
 student follows the teacher's logits and projected features.
 
-The current implementation supports BACE, BBBP, ClinTox, SIDER, and Tox21.
-
 ## Installation
 
 Python 3.10 is recommended.
